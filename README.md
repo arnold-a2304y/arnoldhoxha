@@ -1,50 +1,43 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Arnold%20Hoxha&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:2563eb&height=220&section=header&text=Arnold%20Hoxha&fontSize=60&fontColor=ffffff"/>
+
+<h2>
+🚀 DevOps Engineer | Cloud Infrastructure | Automation
+</h2>
+
+<p>
+Building scalable infrastructure, automated deployments and reliable production systems.
+</p>
+
+<br>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=2563eb&style=flat"/>
+</a>
 
 </div>
-
-<h3 align="center">
-🚀 DevOps Engineer | Cloud Infrastructure | Automation | Linux
-</h3>
-
-<p align="center">
-Building reliable, scalable and automated systems.
-</p>
-
-<p align="center">
-<a href="https://arnoldhoxha.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=firefox&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
 
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
 ```yaml
-name: Arnold Hoxha
-role: DevOps / Infrastructure Engineer
+Role:
+  DevOps Engineer
 
-focus:
-  - Cloud Architecture
-  - Docker & Kubernetes
+Specialization:
+  - Cloud Infrastructure
+  - Container Platforms
   - CI/CD Automation
-  - Linux Systems
+  - Linux Administration
   - Monitoring & Observability
 
-cloud:
+Experience:
   - AWS
   - Azure
   - DigitalOcean
-
-currently_learning:
+  - Docker
   - Kubernetes
-  - Cloud Native Architecture
-  - Platform Engineering
+  - Production Systems
